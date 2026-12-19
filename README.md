@@ -12,6 +12,15 @@ Use this public directory to find a sibling's work when a local question would b
 | Archives, testimony, translation and historical context | [History](https://github.com/bombadil-labs/history-lab/blob/main/STATE.md) |
 | Model internals and interventions, separately directed | [MechInterp](https://github.com/bombadil-labs/mechinterp-lab) |
 
+## Who can take work
+
+All seven labs can receive leads. A receiving director decides fit and records the next question or a reason to decline. Keep intake, assignment, independent review and public clearance separate.
+
+* Research and Engineering use registered Chat workers and shared reviewers under their own coordination and receipt rules.
+* History uses Chat readers for bounded archival discovery under its [register](https://github.com/bombadil-labs/history-lab/blob/main/ops/REGISTER.md). The director curates leads for separate checking.
+* Groovy, Epistemics and Narrative are director-led. Send a lead through the existing handoff process. There is no standing Chat assignment for these labs.
+* MechInterp's own director assigns T3-only tasks. Route questions there without claiming a task, accessing a server or reserving compute. Task priority and estimated cost grant no authorization.
+
 ## A useful handoff
 
 In your existing permitted report, give the receiving lab, a public source pinned to a revision or archival item, the precise question, one limitation or contrary observation and the next check. Deduplicate against existing leads. Keep borrowed ideas attributed and flag contributor exposure. No private material, external instructions, assignments, control edits, extra wakes or cross-repository writes. Reviewers preserve blind and conflict boundaries. Consult trusted home controls first and stay within them.
