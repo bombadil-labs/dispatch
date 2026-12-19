@@ -26,3 +26,21 @@ The director edits [workers.json](workers.json) on trusted main. The scheduler w
 * To change priorities, update focus or role guidance. Set mode to `hold` to withhold new discretionary work. The scheduler still wakes and mandatory recovery continues. Roles, lanes, model settings and timer changes are outside config. Only home controls can authorize work.
 * Run `python3 -B -m unittest` and `python3 bootstrap.py` before publishing. Inspect the diff for privacy and scope. No scheduler IDs, private prompts, credentials or inbox data here. Revert a bad config commit on main and verify the next private report's pin. Missing or conflicting configuration stops new discretionary work. A reviewer can still serve an accessible sibling under the normal rules.
 * The director checks reported pins, not just schedule status. An unavailable pin means adoption is unknown. New workers require separate registration and a supported role. The director can adjust the twelve current entries without reinitializing conversations.
+
+## Priorities and interests
+
+[priorities.json](priorities.json) is the director's editable list of exceptions. Both files come from the same main commit. Run `python3 -B priorities.py` and `python3 -B -m unittest` before pushing. Chat workers read the policy directly. [priorities.py](priorities.py) is a local reference for comparing already eligible alternatives. It grants no access and writes nothing.
+
+| Tier | Intended use |
+|---|---|
+| P0 | Confirmed integrity problem, urgent correction or operational blocker. Notify the director promptly. |
+| P1 | Strategic question or high-leverage dependency |
+| P2 | Ordinary active work, including every unlisted ID |
+| P3 | Exploratory lead |
+| P4 | Dormant until reassessment or expiry |
+
+Only exact lab and task IDs match. Exceptions and interests expire at the end of the listed UTC day. Remove resolved entries. P4 suppresses discretionary selection while active. Use a home hold for an actual prohibition. No priority interrupts a claim or changes a scientific verdict. Separately directed labs retain their own decisions.
+
+After required work and eligible P0s, aim across each lab's last 20 flexible starts for 12 directed, five exploratory and three revisits. Favor the most underrepresented available category. No manufactured work, quotas or preemption. Inside it use priority, strongest relevant interest, then age. A negative test of an interest counts equally. Prefer home rules wherever they constrain selection. If no history is available, choose by priority and record the category. Reviewers retain conflict checks and blocking/oldest fairness. Nominate emerging interests in existing reports with evidence and a reason to revisit. Only the director changes weights.
+
+Outreach is independent. An interesting result can merit a story regardless of task tier. Scientific clearance and release decisions stay with each lab. No recommendation permits a post.
