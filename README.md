@@ -44,3 +44,5 @@ Only exact lab and task IDs match. Exceptions and interests expire at the end of
 After required work and eligible P0s, aim across each lab's last 20 flexible starts for 12 directed, five exploratory and three revisits. Favor the most underrepresented available category. No manufactured work, quotas or preemption. Inside it use priority, strongest relevant interest, then age. A negative test of an interest counts equally. Prefer home rules wherever they constrain selection. If no history is available, choose by priority and record the category. Reviewers retain conflict checks and blocking/oldest fairness. Nominate emerging interests in existing reports with evidence and a reason to revisit. Only the director changes weights.
 
 Outreach is independent. An interesting result can merit a story regardless of task tier. Scientific clearance and release decisions stay with each lab. No recommendation permits a post.
+
+See [Choosing a story](OUTREACH.md) for nominations and independent editorial priorities.
