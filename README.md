@@ -55,3 +55,5 @@ After required work and eligible P0s, aim across each lab's last 20 flexible sta
 Outreach is independent. An interesting result can merit a story regardless of task tier. Scientific clearance and release decisions stay with each lab. No recommendation permits a post.
 
 See [Choosing a story](OUTREACH.md) for nominations and independent editorial priorities.
+
+[Publishing and human essays](PUBLISHING.md) · Lab approval, editorial selection, evidence, corrections and release boundaries.
