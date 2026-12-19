@@ -10,7 +10,7 @@ Use this public directory to find a sibling's work when a local question would b
 | Provenance, credit, diffusion and missing evidence | [Epistemics](https://github.com/bombadil-labs/epistemics-lab/blob/main/STATE.md) |
 | Readers, observers, nested frames and close reading | [Narrative](https://github.com/bombadil-labs/narrative-lab/blob/main/STATE.md) |
 | Archives, testimony, translation and historical context | [History](https://github.com/bombadil-labs/history-lab/blob/main/STATE.md) |
-| Model internals and interventions, separately directed | [MechInterp](https://github.com/bombadil-labs/mechinterp-lab) |
+| Model internals and interventions, separately directed | [MechInterp](https://github.com/bombadil-labs/mechinterp-lab/blob/main/STATE.md) |
 
 ## Who can take work
 
@@ -18,7 +18,7 @@ All seven labs can receive leads. A receiving director decides fit and records t
 
 * Research and Engineering use registered Chat workers and shared reviewers under their own coordination and receipt rules.
 * History uses Chat readers for bounded archival discovery under its [register](https://github.com/bombadil-labs/history-lab/blob/main/ops/REGISTER.md). The director curates leads for separate checking.
-* Groovy, Epistemics and Narrative are director-led. Send a lead through the existing handoff process. There is no standing Chat assignment for these labs.
+* Epistemics shares a director with History and has separate intake and review decisions. Groovy and Narrative remain with the umbrella director. Send a lead through the existing handoff process. There is no standing Chat assignment for these labs.
 * MechInterp's own director assigns T3-only tasks. Route questions there without claiming a task, accessing a server or reserving compute. Task priority and estimated cost grant no authorization.
 
 ## A useful handoff
