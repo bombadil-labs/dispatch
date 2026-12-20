@@ -2,7 +2,6 @@
   "version": 1,
   "mix": {"directed": 60, "explore": 25, "revisit": 15},
   "tasks": [
-    {"lab":"research-lab","id":"ORDERGAP26-A1-R-5d0215a2-S","priority":"P1","expires":"2026-12-22","why":"Close the recovered synthesis without widening the reviewed result."},
     {"lab":"engineering-lab","id":"review:GLASS-structural-image-certificate","priority":"P1","expires":"2026-12-26","why":"Resolve the scope of the certificate comparison before building on it."}
   ],
   "interests": [

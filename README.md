@@ -57,3 +57,9 @@ Outreach is independent. An interesting result can merit a story regardless of t
 See [Choosing a story](OUTREACH.md) for nominations and independent editorial priorities.
 
 [Publishing and human essays](PUBLISHING.md) · Lab approval, editorial selection, evidence, corrections and release boundaries.
+
+### Research mailbox pilot
+
+Research computes [resident hints](https://github.com/bombadil-labs/research-lab/blob/research/project-coordination/ops/DIRECTOR.md) on gateway refresh from the hydrated queue, rather than copying admission history to Dispatch. The [home procedure](https://github.com/bombadil-labs/research-lab/blob/main/ops/WORKFORCE.md) and [inventory limits](https://github.com/bombadil-labs/research-lab/blob/main/ops/RESEARCH_INVENTORY.md) apply. A hint never reserves a task. If absent or stale use normal controls. Keep nominations in existing reports until a director routes them.
+
+Evaluate from actual wakes. Record the worker's Dispatch pin, whether the current mailbox matched, first unresolved check, admitted checkpoint or proposal and independent outcome where applicable. Count unchanged blockers separately from idle and substantive work. No worker should have to perform a fresh historical survey to validate an unchanged, already checked inventory. Review drift or missed obligations before extending this pilot to another lab.
