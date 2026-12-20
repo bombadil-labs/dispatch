@@ -37,3 +37,12 @@ class Config(unittest.TestCase):
                 self.assertIn('No self-review', prompt)
             if key.startswith('H'):
                 self.assertIn('No admission, writes', prompt)
+
+    def test_research_lanes(self):
+        for n in '123':
+            prompt = render('R'+n)
+            self.assertIn('send commands only via research/commands-w'+n, prompt)
+            self.assertIn('after accepted admission', prompt)
+            self.assertIn('research/project-coordination:lab/factory/decisions/', prompt)
+            self.assertIn('Stop on contrary routing', prompt)
+            self.assertNotIn('research/commands-w'+n+' only', prompt)

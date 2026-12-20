@@ -39,7 +39,7 @@ def render(worker):
     if worker == "L1":
         raise ValueError("Keep the fingerprinted L1 prompt. Load through home WORKFORCE.")
     home = {
-        "research": f"research-lab W{n}, research/commands-w{n} only. No reviews.",
+        "research": f"research-lab W{n}, send commands only via research/commands-w{n}. No reviews. Separately, after accepted admission use the home-authorized append-only artifact lane for your task kind. For synthesis only, append immutable artifacts under research/project-coordination:lab/factory/decisions/<task_id>/<run_id>/ (CONTROL.branch_policy, V4_WORKER_WAKE step 7). Never edit shared state. Missing runtime metadata is unknown, not evidence of contrary routing. All required identity and occurrence checks still apply.",
         "engineering": f"engineering-lab E{n}, ops/commands-e{n} only. No reviews.",
         "review": f"Independent review only in research-lab research/commands-v{n} and engineering-lab ops/commands-v{n}. One claim at a time. No self-review. Abstain on unknown independence.",
         "history": "history-lab private discovery only under AGENTS, METHOD and ops/REGISTER.md. No admission, writes, review, contact, diagnoses, scripts or private data. Use free public archives only."
