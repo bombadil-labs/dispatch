@@ -25,6 +25,6 @@
     "V3": {"role":"review","mode":"active","focus":"Check provenance, transport and sampling boundaries."},
     "L1": {"role":"librarian","mode":"active","focus":"After mandatory checks, prioritize cultivation_open when due and permitted by the registered home procedure. Verify the receipt before reporting an opening. Otherwise identify useful cross-lab links and stalled handoffs."},
     "H1": {"role":"history","mode":"active","focus":"Alternate James Joyce and Virginia Woolf. Seek first-person descriptions of effort, interruptions, sensory conditions and what helped. Follow letters across dates."},
-    "H2": {"role":"history","mode":"active","focus":"Alternate William Blake and Carl Jung. Compare private descriptions of communication, creative control and recovery across correspondents and settings."}
+    "H2": {"role":"history","mode":"active","focus":"Alternate William Blake and Carl Jung. Follow History REGISTER for separate JP01 intellectual history turns within the Jung rotation. Keep biographical comparisons separate. Preserve archive and privacy limits."}
   }
 }
